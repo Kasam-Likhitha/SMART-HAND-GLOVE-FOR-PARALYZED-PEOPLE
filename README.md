@@ -1,49 +1,52 @@
-# Smart Hand Glove for Paralyzed People
+# Smart Hand Glove for Paralyzed People Using Arduino
 
 ## Project Overview
-The Smart Hand Glove is an assistive technology project designed to help people with paralysis perform simple tasks or communicate through hand gestures. The system uses sensors integrated into a glove to detect finger movements and process the signals using a microcontroller.
+The Smart Hand Glove is an assistive technology project developed using Arduino and flex sensors. It detects finger bending movements and uses the sensor readings to identify predefined hand gestures. The system aims to support communication and accessibility for people with limited mobility.
 
 ## Objectives
-- Assist people with limited hand movement.
-- Detect finger bending and hand gestures using sensors.
-- Convert recognized gestures into predefined commands.
-- Explore accessible communication and device-control solutions.
+- Detect finger movements using flex sensors.
+- Read and process sensor values using Arduino.
+- Recognize predefined gestures based on finger positions.
+- Explore assistive communication through gesture recognition.
 
-## Components Used
-- Microcontroller (Arduino Uno or compatible board)
+## Hardware Components
+- Arduino Uno
 - Flex Sensors
+- Resistors
 - Connecting Wires
-- Glove
-- Power Supply
-- Optional: Bluetooth Module, LCD Display, or Buzzer
+- Hand Glove
+- Breadboard
+- USB Cable or Suitable Power Supply
 
 ## Working Principle
-1. Flex sensors detect finger bending.
-2. The microcontroller reads the sensor values.
-3. The program compares the readings with predefined thresholds.
-4. Recognized gestures can trigger corresponding messages or device-control commands.
-5. Optional Bluetooth connectivity can transmit the output to another device.
+1. Flex sensors are attached to the fingers of the glove.
+2. When a finger bends, the resistance of its flex sensor changes.
+3. Arduino reads the corresponding analog voltage through its analog input pins.
+4. The program compares the readings with calibrated threshold values.
+5. Each recognized finger pattern can be mapped to a predefined gesture or command.
 
 ## Technologies Used
-- Embedded C/C++
 - Arduino IDE
-- Sensor Interfacing
+- Embedded C/C++
+- Flex Sensor Interfacing
 - Analog-to-Digital Conversion (ADC)
+- Sensor Calibration
 - Embedded Systems
 
 ## Applications
-- Assistive communication
-- Gesture-based device control
-- Accessibility-focused embedded system development
+- Gesture-based assistive communication
+- Wearable electronics
+- Accessibility-focused prototypes
+- Human-machine interaction
 
-## Future Improvements
-- Add speech output for recognized gestures.
-- Develop a mobile application for communication.
+## Future Enhancements
+- Add a voice module or text-to-speech output.
+- Integrate an LCD or Bluetooth module.
 - Improve gesture recognition accuracy.
-- Add wireless connectivity.
+- Develop a mobile application to display recognized messages.
 
 ## Project Outcome
-This project explores how embedded systems and wearable sensors can support assistive technology and improve accessibility.
+This project demonstrates the use of flex sensors and Arduino to detect finger movements and explore gesture-based assistive technology.
 
-## Disclaimer
-This is an assistive technology prototype. Its functionality depends on the implemented hardware and software and should not be considered a medically validated device.
+## Note
+This is an assistive technology prototype. Its ability to recognize gestures depends on the implemented hardware, sensor calibration, and software. It is not a medically validated communication device.
