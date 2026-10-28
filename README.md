@@ -48,5 +48,4 @@ The Smart Hand Glove is an assistive technology project developed using Arduino 
 ## Project Outcome
 This project demonstrates the use of flex sensors and Arduino to detect finger movements and explore gesture-based assistive technology.
 
-## Note
-This is an assistive technology prototype. Its ability to recognize gestures depends on the implemented hardware, sensor calibration, and software. It is not a medically validated communication device.
+
